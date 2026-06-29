@@ -1,0 +1,6 @@
+streamlit
+pypdf
+groq
+scikit-learn
+numpy
+python-dotenv
